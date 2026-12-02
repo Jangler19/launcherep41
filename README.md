@@ -1,0 +1,1 @@
+Updates do Cabal Synergy.
